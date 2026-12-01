@@ -1080,41 +1080,68 @@ ansicon = {version = "*", markers = "platform_system == \"Windows\""}
 
 [[package]]
 name = "jpype1"
-version = "1.5.0"
-description = "A Python to Java bridge."
+version = "1.8.1"
+description = "A Python to Java bridge"
 optional = false
-python-versions = ">=3.7"
+python-versions = ">=3.8"
 files = [
-    {file = "JPype1-1.5.0-cp310-cp310-macosx_10_9_universal2.whl", hash = "sha256:7b6b1af3f9e0033080e3532c2686a224cd14706f36c14ef36160a2a1db751a17"},
-    {file = "JPype1-1.5.0-cp310-cp310-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:0ed36803734b812c78ca9228dd3291128ac80b2a1d06c293d60b5c2f049040b4"},
-    {file = "JPype1-1.5.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:a02b2f05621c119d35f4acc501b4261eeb48a4af7cc13d9afc2e9eb316c4bd29"},
-    {file = "JPype1-1.5.0-cp310-cp310-win_amd64.whl", hash = "sha256:0b40c76e075d4fed2c83340bb30b7b95bbc396fd370c564c6b608faab00ea4ef"},
-    {file = "JPype1-1.5.0-cp311-cp311-macosx_10_9_universal2.whl", hash = "sha256:85a31b30b482eaf788b21af421e0750aa0be7758307314178143a76632b0ad04"},
-    {file = "JPype1-1.5.0-cp311-cp311-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:20f0229d7aaa04c480a7fa271cbd161ded58cecd838ba52a4e01bea21b60a058"},
-    {file = "JPype1-1.5.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:5ef976e0f3b2e9604469f449f30bb2031941a159a0637f4c16adb2c5076f3e81"},
-    {file = "JPype1-1.5.0-cp311-cp311-win_amd64.whl", hash = "sha256:2bc987205ff8d2d8e36dfbef05430e0638e85d4fee1166ba58ebfa6f7a67cdf8"},
-    {file = "JPype1-1.5.0-cp312-cp312-macosx_10_9_universal2.whl", hash = "sha256:8714bfaf09d6877160bc7ac97812016ccb09f6d7ba5ea2a9f519178aefcca93f"},
-    {file = "JPype1-1.5.0-cp312-cp312-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:1696196a8b6ea2f8ad3280249014406de919088494b94a84581da01752d98dca"},
-    {file = "JPype1-1.5.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:8649b526eccb4047881ad60bdb1974eb71a09cdb7f8bda17c96fdc0f9a3f2d1e"},
-    {file = "JPype1-1.5.0-cp312-cp312-win_amd64.whl", hash = "sha256:9aafc00b00bf8c1b624081e5d4ab87f7752e6c7ee6a141cfc332250b05c6d42f"},
-    {file = "JPype1-1.5.0-cp37-cp37m-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:ccb9c786e9b709c6390c89e200036b2080bf668cce118561a0cfd74eae43903f"},
-    {file = "JPype1-1.5.0-cp37-cp37m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:aa5a27cba59865f034259657fd322ca0a5cde82e691a1180c6a8040d2e0c0788"},
-    {file = "JPype1-1.5.0-cp38-cp38-macosx_10_9_x86_64.whl", hash = "sha256:cff64ac1980d899841cbc561b097eeec8106b34d70c42342b211b83005562f88"},
-    {file = "JPype1-1.5.0-cp38-cp38-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:439e006a3a74bd26e15ab6bca873e3572087667b5525cb82244a1945dd607d80"},
-    {file = "JPype1-1.5.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:b437ce6fadaf5562576b2b5919fa0a5174a92f70a7d903f0faf8dff6f34199fa"},
-    {file = "JPype1-1.5.0-cp38-cp38-win_amd64.whl", hash = "sha256:a01eba1fdf5869e46dc7336a8ff2a97a66d209c8d5f23a64f7f23b70e55ffc0f"},
-    {file = "JPype1-1.5.0-cp39-cp39-macosx_10_9_x86_64.whl", hash = "sha256:e8d9bdd137e7cecabebd46ce7d3539fd53745018974d0bc3ec0a3634c2e53af5"},
-    {file = "JPype1-1.5.0-cp39-cp39-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:c9f8f01474186bf69bf05dd9a5ef4d5b2159980cfc9d8da91e021d682cc32552"},
-    {file = "JPype1-1.5.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:f7aa1469d75f9b310f709b61bb2faa4cef4cbd4d670531ad1d1bb53e29cfda05"},
-    {file = "JPype1-1.5.0-cp39-cp39-win_amd64.whl", hash = "sha256:6bfdc101c56cab0b6b16e974fd8cbb0b3f7f14178286b8b55413c5d82d5f2bea"},
-    {file = "JPype1-1.5.0.tar.gz", hash = "sha256:425a6e1966afdd5848b60c2688bcaeb7e40ba504a686f1114589668e0631e878"},
+    {file = "jpype1-1.8.1-cp310-cp310-macosx_11_0_universal2.whl", hash = "sha256:7fd03af0b39b6d78b45717a9d65dd07d69314d2e9c61aded0002469a5b9b037a"},
+    {file = "jpype1-1.8.1-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:8d17ba34d39eec44909017527ada2e578361af91c8d7e70316c3e7c348088d35"},
+    {file = "jpype1-1.8.1-cp310-cp310-manylinux_2_24_i686.manylinux_2_28_i686.whl", hash = "sha256:ca98eea77bbc27db487fee30ed2514d566405a39b7d5a311e3ba3e30c7a4e73b"},
+    {file = "jpype1-1.8.1-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:ca8fcd0fd8996dd32b2dde8f16cb8894f6415f327989455dfbcfdde21aa45e92"},
+    {file = "jpype1-1.8.1-cp310-cp310-win_amd64.whl", hash = "sha256:9ec95a675ed47a29757c87e7b2cf3a89611ac7ad6ee50288e403b68bed4a83b7"},
+    {file = "jpype1-1.8.1-cp311-cp311-macosx_11_0_universal2.whl", hash = "sha256:bf57f56aaaccb66c99b19523f46f2b59c7ad47cc702ee75d224d999f5f7bcb2d"},
+    {file = "jpype1-1.8.1-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:261bd60821f0bf8e3e2c7e1e03eb473afee82a311954eca4012ce0e9b074a84b"},
+    {file = "jpype1-1.8.1-cp311-cp311-manylinux_2_24_i686.manylinux_2_28_i686.whl", hash = "sha256:a3e66770fbb27d6fb177ad0df8ac1dff20ac5ba38b73d488011776bbf5f74783"},
+    {file = "jpype1-1.8.1-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:b1bfae94762897e130818584f3f04711ad78d023f2de09cdc3f4b41d1f14e170"},
+    {file = "jpype1-1.8.1-cp311-cp311-win_amd64.whl", hash = "sha256:f0ea124c021fce92714abf67733d291c0758f63ba58d94337ab2b5ea8deaf034"},
+    {file = "jpype1-1.8.1-cp312-cp312-macosx_11_0_universal2.whl", hash = "sha256:a34acf1a53642e72477af507b7f207344266f9cef8aa04996f47e99bf69b5324"},
+    {file = "jpype1-1.8.1-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:16c88a7aef613612b169c32a8c06773ab3548098d90a842443a228dda04a96ce"},
+    {file = "jpype1-1.8.1-cp312-cp312-manylinux_2_24_i686.manylinux_2_28_i686.whl", hash = "sha256:c94f59ec058af81d731d3344d5e2c7b6b9e21673576e0b6d835ddff072c3fad6"},
+    {file = "jpype1-1.8.1-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:31007cadaed1296e945920bc9a7d2bc4b109be5a231078878a3eb2e7cd3740a1"},
+    {file = "jpype1-1.8.1-cp312-cp312-win_amd64.whl", hash = "sha256:0a13024e78f15ce818d2c464e5c777cf27666b20416ea944d93b449e9fc269b2"},
+    {file = "jpype1-1.8.1-cp313-cp313-macosx_11_0_universal2.whl", hash = "sha256:aee3edcd89f81b941ee05485fd943325e81587ed83b720413420814ecbbf55a9"},
+    {file = "jpype1-1.8.1-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:b19e121f818929b226375d8060bf0215cca49d4c9a68bae5c72678a0aea5d9f7"},
+    {file = "jpype1-1.8.1-cp313-cp313-manylinux_2_24_i686.manylinux_2_28_i686.whl", hash = "sha256:0db3f2d8c98f1acfc9262b13e1c1c0c7ffe319288b15fdaa73600755dc75f8c9"},
+    {file = "jpype1-1.8.1-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:e8aee7b2437fb760f73fe6ecc615eeab2b600a647bbccdcf507af0c15424b94e"},
+    {file = "jpype1-1.8.1-cp313-cp313-win_amd64.whl", hash = "sha256:473eb8e1ab54103747bcbc9344215468e04c4c85b0dd9a1466abb0b477afec39"},
+    {file = "jpype1-1.8.1-cp313-cp313t-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:ca4c6401acce566ad4a95634d5b5ae437b86db06f6530694547a7d6b1042bbd9"},
+    {file = "jpype1-1.8.1-cp313-cp313t-manylinux_2_24_i686.manylinux_2_28_i686.whl", hash = "sha256:565493451b000edc9c1176c4f3b2adf904d9473b875d87dc4e2574d4cf13578e"},
+    {file = "jpype1-1.8.1-cp313-cp313t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:2805d2bd020964d1b723d840125ad28e1d151396e78fdfd076155f986e88109b"},
+    {file = "jpype1-1.8.1-cp314-cp314-macosx_11_0_universal2.whl", hash = "sha256:55373f7998f7ad3644ec1545bd15bf1bcf31ac07909e104328f7511da2d5f2cc"},
+    {file = "jpype1-1.8.1-cp314-cp314-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:93689a7ebc0df8a61db30b8d42a91e4d2c8fa90e08fef0c072efc81e79ceeab0"},
+    {file = "jpype1-1.8.1-cp314-cp314-manylinux_2_24_i686.manylinux_2_28_i686.whl", hash = "sha256:dfecef1937ac82b9ea5a1ca403b5a0e1db2c8479697272e07199dfd7f9fcf243"},
+    {file = "jpype1-1.8.1-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:5fd3eff757e30d8060ffa83ccae48cdcd134cca7ddb907db574a3539d1de3953"},
+    {file = "jpype1-1.8.1-cp314-cp314-win_amd64.whl", hash = "sha256:0936a56d831279db8e618a0dc10b9b4ca89f7f79aa2059ed0085a3f9b662cf07"},
+    {file = "jpype1-1.8.1-cp314-cp314t-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:50baf94fb556cb055743f0fc76ebdef628e6ede170547e80cc4d8e95d1ca6484"},
+    {file = "jpype1-1.8.1-cp314-cp314t-manylinux_2_24_i686.manylinux_2_28_i686.whl", hash = "sha256:1be739f3378c04416b886a2b831e6e0935b454bbf721eb9e516bcb2f09c1cc02"},
+    {file = "jpype1-1.8.1-cp314-cp314t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:b7918a13b386f81b3c4f04569d9ed4174b058e13e126eeea408ac40cae12589a"},
+    {file = "jpype1-1.8.1-cp315-cp315-macosx_11_0_universal2.whl", hash = "sha256:3e869185ed9cb2f55526f1007ce54bb21dbb85a83448d5273ecb224fa01feedd"},
+    {file = "jpype1-1.8.1-cp315-cp315-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:fb255e889bf1269c30861e9aeaa57c9ba2e733ba9ad26a06e2ba905c7eaa52ca"},
+    {file = "jpype1-1.8.1-cp315-cp315-manylinux_2_24_i686.manylinux_2_28_i686.whl", hash = "sha256:e3e750dd35c317b8415e9a6c3202e26011e6c51ba7bca638a43a6ea02d81f69c"},
+    {file = "jpype1-1.8.1-cp315-cp315-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:72cbd71fd1f6f090445589808787cd1ac043cba1513ddba41f2102c7970495de"},
+    {file = "jpype1-1.8.1-cp315-cp315-win_amd64.whl", hash = "sha256:958cd8edb6ffde0ce97001a72b48b4e4ef97335d1a0512a0def8b5bb587713cc"},
+    {file = "jpype1-1.8.1-cp315-cp315t-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:d4dd4c12d6c254072ee445b7a06b4b8d527d85471a25fa202aa63bb912210a5a"},
+    {file = "jpype1-1.8.1-cp315-cp315t-manylinux_2_24_i686.manylinux_2_28_i686.whl", hash = "sha256:7e5b46bd1fbb1dcfb34808ca477d0828342ce2d23984f50f215669c045d62553"},
+    {file = "jpype1-1.8.1-cp315-cp315t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:85049079bf4e21a9de85453db749fece14c24fc35f106043b1b373ccf952918c"},
+    {file = "jpype1-1.8.1-cp38-cp38-macosx_11_0_universal2.whl", hash = "sha256:80e3ef484bc84c2cfbd097c0ca5e2f3633b61dbc02e1b6c5bd1aada841d2f1f1"},
+    {file = "jpype1-1.8.1-cp38-cp38-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:196d92be824ac071932f541d2e143baee9b993551963e796613c1c494d20f5d3"},
+    {file = "jpype1-1.8.1-cp38-cp38-manylinux_2_24_i686.manylinux_2_28_i686.whl", hash = "sha256:25d113688d37d32248597db06b47e81e35c0238996dc32953ba9ac3247a1953d"},
+    {file = "jpype1-1.8.1-cp38-cp38-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:0f9981f2f0c9bdabf8e43efadee8fe1ac42fb3cb268bf1c74b369c65f5a5ce30"},
+    {file = "jpype1-1.8.1-cp38-cp38-win_amd64.whl", hash = "sha256:39e358f4666131fef2352bd6c52b8c2f2934c6c643b1847710cde613cc4c5cf5"},
+    {file = "jpype1-1.8.1-cp39-cp39-macosx_11_0_universal2.whl", hash = "sha256:aae3f1ac6d99c6a0bf4ddd0ba35146e43669325468a96389f917212af0050b6b"},
+    {file = "jpype1-1.8.1-cp39-cp39-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:ef8855bec151a3ee70474255f70371536bffe4528ddd8e352cfc970f4e66875c"},
+    {file = "jpype1-1.8.1-cp39-cp39-manylinux_2_24_i686.manylinux_2_28_i686.whl", hash = "sha256:0916201e7638a0aebac68b57d9626a7baf4a493b041c163bc61df99880152d6a"},
+    {file = "jpype1-1.8.1-cp39-cp39-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:f73a619d4b4783b4e6f7d48a47655f105faff98c420760975de465b44c8e099b"},
+    {file = "jpype1-1.8.1-cp39-cp39-win_amd64.whl", hash = "sha256:5adfa0c6523af02d223919b4d7981dfb75dc945798470c27e0dafe795863e1b0"},
+    {file = "jpype1-1.8.1.tar.gz", hash = "sha256:d3b49ba73868eb16045d2870f23d50326caefad7782bb754a82a40738ca369ca"},
 ]
 
 [package.dependencies]
 packaging = "*"
 
 [package.extras]
-docs = ["readthedocs-sphinx-ext", "sphinx", "sphinx-rtd-theme"]
+docs = ["sphinx", "sphinx-rtd-theme", "towncrier"]
 tests = ["pytest"]
 
 [[package]]
